@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2858c7"/>
+      <stop offset="1" stop-color="#24246f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="166" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="18"/>
+  <path d="M169 139h57l28 74-37 29c27 56 64 93 120 120l29-37 74 28v57c0 24-19 43-43 43-143 0-259-116-259-259 0-24 19-43 43-43Z" fill="#fff" transform="translate(-34 -40) scale(.96)"/>
+  <text x="256" y="407" text-anchor="middle" fill="#fff" font-family="Tahoma,Arial,sans-serif" font-size="72" font-weight="700">پ‌ن</text>
+</svg>
