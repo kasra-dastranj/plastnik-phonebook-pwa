@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">دفترچه تلفن پلاستونیک</title>
+  <desc id="desc">نسخه ماسک‌پذیر نشان رسمی پلاستونیک و تلفن</desc>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="20" x2="476" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#174c85"/>
+      <stop offset="1" stop-color="#021e4f"/>
+    </linearGradient>
+    <linearGradient id="phoneBg" x1="308" y1="294" x2="456" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49c4ff"/>
+      <stop offset="1" stop-color="#147bd1"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#000b26" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="70" cy="60" r="230" fill="#fff" opacity=".035"/>
+  <circle cx="442" cy="456" r="175" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="18"/>
+
+  <image href="plastonic-cycle-official.png" x="82" y="52" width="312" height="301"
+    preserveAspectRatio="xMidYMid meet" filter="url(#shadow)"/>
+
+  <g filter="url(#shadow)" transform="translate(55 70) scale(.78)">
+    <circle cx="385" cy="384" r="92" fill="#fff"/>
+    <circle cx="385" cy="384" r="78" fill="url(#phoneBg)"/>
+    <path d="M337 333c0-7 6-13 13-13h18l14 35-19 14c12 24 28 40 52 52l14-19 35 14v18c0 7-6 13-13 13-63 0-114-51-114-114Z" fill="#fff" transform="translate(-11 -8) scale(.94)"/>
+  </g>
+</svg>

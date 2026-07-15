@@ -1,12 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">دفترچه تلفن پلاستونیک</title>
+  <desc id="desc">ترکیب نشان چرخشی پلاستونیک و نماد تلفن</desc>
   <defs>
-    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2858c7"/>
-      <stop offset="1" stop-color="#24246f"/>
+    <linearGradient id="bg" x1="56" y1="28" x2="462" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#063f73"/>
+      <stop offset="1" stop-color="#001a4b"/>
     </linearGradient>
+    <linearGradient id="phoneBg" x1="308" y1="294" x2="456" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49c4ff"/>
+      <stop offset="1" stop-color="#147bd1"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="13" stdDeviation="13" flood-color="#000b26" flood-opacity=".38"/>
+    </filter>
   </defs>
+
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="166" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="18"/>
-  <path d="M169 139h57l28 74-37 29c27 56 64 93 120 120l29-37 74 28v57c0 24-19 43-43 43-143 0-259-116-259-259 0-24 19-43 43-43Z" fill="#fff" transform="translate(-34 -40) scale(.96)"/>
-  <text x="256" y="407" text-anchor="middle" fill="#fff" font-family="Tahoma,Arial,sans-serif" font-size="72" font-weight="700">پ‌ن</text>
+  <circle cx="82" cy="65" r="220" fill="#fff" opacity=".035"/>
+  <circle cx="445" cy="455" r="180" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="20"/>
+
+  <!-- نشان دقیق استخراج‌شده از فایل رسمی تحویلی -->
+  <image href="plastonic-cycle-official.png" x="68" y="45" width="334" height="322"
+    preserveAspectRatio="xMidYMid meet" filter="url(#shadow)"/>
+
+  <!-- تلفن -->
+  <g filter="url(#shadow)">
+    <circle cx="385" cy="384" r="92" fill="#fff"/>
+    <circle cx="385" cy="384" r="78" fill="url(#phoneBg)"/>
+    <path d="M337 333c0-7 6-13 13-13h18l14 35-19 14c12 24 28 40 52 52l14-19 35 14v18c0 7-6 13-13 13-63 0-114-51-114-114Z" fill="#fff" transform="translate(-11 -8) scale(.94)"/>
+  </g>
+
+  <rect x="8" y="8" width="496" height="496" rx="105" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="4"/>
 </svg>

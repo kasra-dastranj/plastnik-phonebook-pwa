@@ -1,11 +1,12 @@
-const CACHE_VERSION = 'plastnik-phonebook-pwa-v2-secure';
+const CACHE_VERSION = 'plastnik-phonebook-pwa-v5-company-dialer';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon.svg',
   './icon-192.png',
   './icon-432.png',
+  './icon-maskable-512.png',
+  './plastonic-cycle-official.png',
   './contacts.enc.json',
 ];
 
