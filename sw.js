@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'plastnik-phonebook-pwa-v5-company-dialer';
+const CACHE_VERSION = 'plastnik-phonebook-pwa-v6-two-pauses';
 const APP_SHELL = [
   './',
   './index.html',
