@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'plastnik-phonebook-pwa-v6-two-pauses';
+const CACHE_VERSION = 'plastnik-phonebook-pwa-v7-contacts-2026-12-05';
 const APP_SHELL = [
   './',
   './index.html',
@@ -13,7 +13,7 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_VERSION)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then((cache) => cache.addAll(APP_SHELL.map((path) => new Request(path, { cache: 'reload' }))))
       .then(() => self.skipWaiting()),
   );
 });
